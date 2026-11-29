@@ -1,18 +1,18 @@
 {
-  "total_jobs": 48497,
-  "visa_friendly": 1692,
-  "english_friendly": 905,
-  "companies_tracked": 15308,
+  "total_jobs": 47327,
+  "visa_friendly": 1685,
+  "english_friendly": 891,
+  "companies_tracked": 15054,
   "categories": {
-    "Other": 32533,
-    "Werkstudent & Internship": 5492,
-    "Software Engineering": 4387,
-    "Software Tester": 223,
-    "Data Science & ML": 1940,
-    "Infrastructure & SRE": 2262,
-    "Data Engineering": 845,
-    "Design & UX": 693,
-    "Hardware Engineering": 122
+    "Other": 31735,
+    "Werkstudent & Internship": 5375,
+    "Software Engineering": 4269,
+    "Software Tester": 220,
+    "Data Science & ML": 1893,
+    "Infrastructure & SRE": 2206,
+    "Data Engineering": 826,
+    "Design & UX": 682,
+    "Hardware Engineering": 121
   },
-  "last_updated": "2026-11-29 15:00 UTC"
+  "last_updated": "2026-11-29 23:42 UTC"
 }
